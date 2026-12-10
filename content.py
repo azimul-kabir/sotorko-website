@@ -70,7 +70,7 @@ BN = {
     ],
     "features_title": "কী কী পাবেন",
     "features": [
-        ("message", "মেসেজ যাচাই", "মেসেজ শেয়ার করুন বা ফোন কল নিয়ে কয়েকটি প্রশ্নের উত্তর দিন। সতর্ক বিপদের লক্ষণগুলো বাংলায় বুঝিয়ে দেয় এবং চাইলে পড়ে শোনায়।"),
+        ("message", "মেসেজ যাচাই", "মেসেজ শেয়ার করুন বা ফোন কল নিয়ে কয়েকটি প্রশ্নের উত্তর দিন। সতর্ক বিপদের লক্ষণগুলো বাংলায় বুঝিয়ে দেয়, মেসেজের কোন কথায় সেগুলো ধরা পড়েছে তা দেখায় এবং চাইলে পড়ে শোনায়।"),
         ("number", "নম্বর যাচাই ও অভিযোগ", "কোনো নম্বর নিয়ে অভিযোগ করুন বা আগের অভিযোগ দেখুন। অন্তত পাঁচটি অভিযোগ জমা হলে ফল দেখায়। অভিযোগগুলো যাচাই করা হয়নি।"),
         ("family", "পরিবার সুরক্ষা", "পরিবারের কেউ মেসেজ যাচাই করে বিপদের ফল পেলে আপনার কাছে সতর্কবার্তা যেতে পারে। দুজনের সম্মতি লাগে, আর যেকোনো সময় বন্ধ করা যায়।"),
         ("sos", "আমি প্রতারিত হয়েছি ও জিডি", "প্রতারিত হলে এখন কী করবেন, দেখে নিন। সেবাদাতার কাছে অভিযোগ বা থানায় জিডির খসড়া তৈরি করে প্রিন্ট করুন বা PDF হিসেবে রাখুন।"),
@@ -208,7 +208,7 @@ EN = {
     ],
     "features_title": "What you get",
     "features": [
-        ("message", "Check a message", "Share a message or answer a few questions about a call. Sotorko explains the warning signs in plain language and can read them aloud."),
+        ("message", "Check a message", "Share a message or answer a few questions about a call. Sotorko explains the warning signs in plain language, shows the words that raised a flag in a message and can read the result aloud."),
         ("number", "Check or report a number", "Report a number or look up existing complaints. The app shows unverified reports once at least five have been submitted about the number."),
         ("family", "Family guardian", "Get an alert when a family member checks a message and gets a Danger result. Both people agree and either can stop alerts. Guardians can see when notifications are disabled. The sender can see when the guardian opened their alerts."),
         ("sos", "I've been scammed & GDs", "See what to do after a scam. Draft a complaint for your provider or a police GD, then print it or save it as a PDF."),
