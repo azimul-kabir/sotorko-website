@@ -2,7 +2,7 @@
  "bn": {
   "lang": "bn",
   "title": "সতর্ক গোপনীয়তা নীতি",
-  "updated": "সর্বশেষ হালনাগাদ: ২৬ নভেম্বর ২০২৬",
+  "updated": "সর্বশেষ হালনাগাদ: ১০ ডিসেম্বর ২০২৬",
   "intro": "সতর্ক (অ্যাপ) পরিচালনা করেন Azimul Kabir Apu (\"আমরা\")। আমাদের সাথে যোগাযোগ: sotorko@azimulkabir.com।",
   "sections": [
    [
@@ -25,6 +25,7 @@
      [
       "ul",
       [
+       "স্ক্রিনশট বেছে নিলে বা শেয়ার করলে সতর্ক ফোনেই ছবির লেখা পড়ে। ছবিটি জমা রাখা বা আপলোড করা হয় না। যাচাইয়ের আগে লেখা মিলিয়ে দেখে ঠিক করতে পারবেন। যে লেখা যাচাই করেন, তার জন্য পেস্ট করা মেসেজের একই নিয়ম প্রযোজ্য।",
        "আপনি যে মেসেজ পেস্ট, শেয়ার বা সিলেক্ট করেন এবং যে প্রেরক লেখেন, তা ফোনেই যাচাই হয় এবং শুধু পর্দায় থাকে। আমরা তা জমা রাখি না।",
        "ফোন কল যাচাইয়ে আপনি কল সম্পর্কে যে উত্তরগুলো বেছে নেন, সতর্ক শুধু সেগুলো দেখে। অ্যাপ কল শোনে না বা কল লগ পড়ে না। উত্তর এবং আপনার লেখা নম্বর যাচাইয়ের সাথে ফোনেই থাকে। পরিবারকে জিজ্ঞাসা বেছে নিলে অ্যান্ড্রয়েড আপনার বেছে নেওয়া অ্যাপে সারাংশ, আপনার লেখা নম্বর এবং বিপদের লক্ষণ পাঠায়।",
        "নিজে থেকে যাচাই (আপনি চালু না করলে বন্ধ থাকে): অ্যান্ড্রয়েডের সেটিংসে আপনি নোটিফিকেশন পড়ার অনুমতি দিলে সতর্ক এসএমএস, হোয়াটসঅ্যাপ, মেসেঞ্জার, ইমো, ভাইবার ও টেলিগ্রামে আসা নতুন মেসেজের নোটিফিকেশন দেখে; অন্য কোনো অ্যাপের নোটিফিকেশন দেখে না। প্রতিটি নোটিফিকেশনে দেখানো লেখা, আর নোটিফিকেশনে প্রেরকের নম্বর থাকলে সেটিও, ফোনেই যাচাই হয়। এগুলো জমা রাখা হয় না, কোথাও পাঠানো হয় না। বিপদের লক্ষণ পেলে সতর্ক আপনাকে একটি সতর্কবার্তা দেখায়, যাতে লেখাটি থাকে শুধু আপনি সেটি খোলা বা সরিয়ে দেওয়া পর্যন্ত; খুললে সাধারণ ফলাফল দেখায়, ঠিক নিজে মেসেজ যাচাই করার মতো।",
@@ -189,7 +190,7 @@
  "en": {
   "lang": "en",
   "title": "Sotorko Privacy Policy",
-  "updated": "Last updated: 26 November 2026",
+  "updated": "Last updated: 10 December 2026",
   "intro": "Sotorko (the app) is run by Azimul Kabir Apu (\"we\"). You can reach us at sotorko@azimulkabir.com.",
   "sections": [
    [
@@ -213,6 +214,7 @@
       "ul",
       [
        "Messages you paste, share or select, and any sender you type, are checked on your phone and kept only on the screen. We do not store them.",
+       "When you choose or share a screenshot, Sotorko extracts the text on your phone. It does not save or upload the image. You can review and edit the extracted text before checking it. Any text you choose to check follows the same rules as a pasted message.",
        "The guided call check uses answers you select about a call. The app never listens to calls or reads the call log. The answers and any number you enter are kept with the check on your phone. If you choose Ask my family, Android shares the summary, any number you typed, and the red flags with the app you pick.",
        "Automatic checks (off unless you turn them on): with the notification access you give in Android's settings, Sotorko sees the notifications of new messages from SMS, WhatsApp, Messenger, imo, Viber and Telegram, and ignores every other app's notifications. It checks the text shown in each notification, and the sender's number if the notification shows one, on your phone. It does not store them or send them anywhere. If it finds red flags it shows you a warning, which holds the text only until you open or dismiss it; opening it shows the usual result, the same as checking the message yourself.",
        "The complaint and GD draft in \"I've been scammed\" is built on your phone from what you type there (for example your name, parents' names, national ID number and addresses). It is not saved after you close the app, and it goes only where you copy, share or print it. If you tap \"Ask my family\", the message, the sender and the red flags Sotorko found are handed to the app you choose (such as WhatsApp or SMS); Sotorko itself sends nothing.",

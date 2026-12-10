@@ -64,7 +64,7 @@ BN = {
     "stats_source": "সূত্র: Policy Research Institute, \"State of DFS Consumer Protection in Bangladesh\" (জরিপ: ৭,২৭৯ জন ব্যবহারকারী, ৪৫টি জেলা, প্রকাশ আনুমানিক ২০২২)।",
     "how_title": "কীভাবে কাজ করে",
     "steps": [
-        ("মেসেজ যাচাই করুন", "মেসেজটি সতর্কে শেয়ার বা পেস্ট করুন।"),
+        ("মেসেজ যাচাই করুন", "মেসেজটি সতর্কে শেয়ার বা পেস্ট করুন। স্ক্রিনশট হলে ছবিটি শেয়ার করুন বা অ্যাপ থেকে বেছে নিন, তারপর পাওয়া লেখা মিলিয়ে যাচাই করুন।"),
         ("ফোন কল যাচাই করুন", "কেউ আমাকে ফোন করেছে বেছে নিয়ে কয়েকটি প্রশ্নের উত্তর দিন।"),
         ("লক্ষণগুলো দেখুন", "কেন সন্দেহ হচ্ছে পড়ুন বা শুনুন।"),
     ],
@@ -202,7 +202,7 @@ EN = {
     "stats_source": "Source: Policy Research Institute, \"State of DFS Consumer Protection in Bangladesh\" (survey of 7,279 users in 45 districts, published around 2022).",
     "how_title": "How it works",
     "steps": [
-        ("Check a message", "Share or paste it into Sotorko."),
+        ("Check a message", "Share or paste the message into Sotorko. For a screenshot, share the image or choose it in the app and review the extracted text before checking."),
         ("Check a phone call", "Choose Someone called me and answer a few questions."),
         ("See what raised a flag", "Read or listen to the reasons."),
     ],
