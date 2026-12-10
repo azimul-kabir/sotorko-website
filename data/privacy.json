@@ -104,7 +104,7 @@
        "অভিভাবক ও পরিবারের সদস্যের সংযোগ: যেকোনো একজন সরিয়ে না দেওয়া পর্যন্ত।",
        "সতর্কবার্তা: প্রায় ৩০ দিন, বা তার আগে অভিভাবক মুছে দিলে তখনই।",
        "অভিভাবকের পুশ টোকেন: ফোনটি সতর্ক ব্যবহার করা পর্যন্ত। Google জানালে যে এটি আর কাজ করে না (যেমন অ্যাপ আনইনস্টলের পর), আমরা মুছে ফেলি; চাইলে আরও আগে মুছতে বলতে পারেন।",
-       "নম্বর নিয়ে অভিযোগ: যিনি অভিযোগ করেছেন তিনি প্রত্যাহার না করা পর্যন্ত, বা অনুরোধে আমরা সরিয়ে না দেওয়া পর্যন্ত।",
+       "নম্বর নিয়ে অভিযোগ: জমা দেওয়ার পর প্রায় ১২ মাস, বা তার আগে অভিযোগকারী প্রত্যাহার করলে বা অনুরোধে আমরা সরিয়ে দিলে তখনই।",
        "ফোনের তথ্য: অ্যাপের ডেটা না মোছা বা আনইনস্টল না করা পর্যন্ত।"
       ]
      ]
@@ -291,7 +291,7 @@
        "Links between a guardian and a family member: until either person removes them.",
        "Alerts: about 30 days, or until the guardian deletes them sooner.",
        "A guardian's push token: while that phone uses Sotorko. We delete it when Google tells us it no longer works (for example after the app is uninstalled), and you can ask us to delete it sooner.",
-       "Number reports: until the person who made the report withdraws it, or we remove it after a request.",
+       "Number reports: about 12 months from submission, or sooner if the reporter withdraws it or we remove it on request.",
        "Data on your phone: until you clear the app's data or uninstall."
       ]
      ]
