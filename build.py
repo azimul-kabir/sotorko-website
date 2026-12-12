@@ -124,10 +124,29 @@ def footer(c, *, base, privacy_href):
 """
 
 
+WARN_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z" fill="none" stroke="currentColor" '
+             'stroke-width="2.2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>')
+PHONE_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" '
+              'stroke-width="2.2"/><path d="m9.5 12 2 2 3.5-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
 def phone(c, base):
-    """A real screenshot (the result of a message check) in a phone frame. width/height keep the layout still while it loads."""
-    return (f'<div class="shot hero-shot"><img src="{base}assets/shots/{c["lang"]}/result.webp" width="{SHOT_SIZES[c["lang"] + "/result"][0]}" height="{SHOT_SIZES[c["lang"] + "/result"][1]}" '
-            f'alt="{e(c["hero_alt"])}" decoding="async" fetchpriority="high"></div>')
+    """The hero picture: two real screenshots (the result of a message check in front, the home screen behind) in phone
+    frames on a green backdrop, with two short labels. width/height keep the layout still while the images load. The
+    labels repeat the lead text, so they are hidden from screen readers; the front screenshot carries the description."""
+    lang = c["lang"]
+
+    def img(name, alt, extra=""):
+        w, h = SHOT_SIZES[f"{lang}/{name}"]
+        return f'<img src="{base}assets/shots/{lang}/{name}.webp" width="{w}" height="{h}" alt="{alt}" decoding="async"{extra}>'
+
+    flags, local = c["hero_chips"]
+    return (f'<div class="hero-visual"><div class="hero-stage">'
+            f'<div class="device device-back">{img("home", "")}</div>'
+            f'<div class="device device-front">{img("result", e(c["hero_alt"]), " fetchpriority=\"high\"")}</div>'
+            f'<p class="chip chip-flags" aria-hidden="true"><span class="chip-icon">{WARN_ICON}</span>{e(flags)}</p>'
+            f'<p class="chip chip-local" aria-hidden="true"><span class="chip-icon">{PHONE_ICON}</span>{e(local)}</p>'
+            f'</div></div>')
 
 
 def render_home(c, *, base, home, switch_href, privacy_href, path, alt_links):
@@ -180,19 +199,19 @@ def render_home(c, *, base, home, switch_href, privacy_href, path, alt_links):
         + f"""<main id="main">
 <section class="hero">
 <div class="wrap hero-grid">
-<div>
+<div class="hero-copy">
 <h1>{e(c['hero_title'])}</h1>
 <p class="lead">{e(c['hero_text'])}</p>
 <div class="actions">
 <a class="btn btn-play" href="#get">{e(c['install_action'])}</a>
 <a class="btn btn-ghost" href="#help">{e(c['help_action'])}</a>
 </div>
+</div>
+{phone(c, base)}
 <div class="hero-how" id="how">
 <h2>{e(c['how_title'])}</h2>
 <ul>{steps}</ul>
 </div>
-</div>
-{phone(c, base)}
 </div>
 </section>
 

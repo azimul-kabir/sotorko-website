@@ -37,7 +37,7 @@ Never edit `data/privacy.json` or `privacy/index.html` by hand.
 
 ### Screenshots
 
-The pictures are real screenshots of the app (a made-up example message and made-up names, no real data), in Bangla and English, as small WebP files in `assets/shots/`: four phone screens (home, check result, "I've been scammed", family guardian) and the filled-in GD application, cropped to the white page. `assets/shots/manifest.json` records their sizes for the page. They go stale when the app's screens change, so refresh them then:
+The pictures are real screenshots of the app (a made-up example message and made-up names, no real data), in Bangla and English, as small WebP files in `assets/shots/`: four phone screens (home, check result, "I've been scammed", family guardian) and the filled-in GD application, cropped to the white page. `assets/shots/manifest.json` records their sizes for the page. The top of the home page shows the check result in front of the home screen, in CSS phone frames on a green backdrop with two short labels (`hero_chips` in `content.py`), all without scripts or extra image files. They go stale when the app's screens change, so refresh them then:
 
 ```bash
 # in the app repository, with an emulator or phone connected and a debug build installed
