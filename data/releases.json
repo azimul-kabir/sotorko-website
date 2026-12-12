@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.8.0",
+  "date": "2026-12-12",
+  "en": [
+   "Check a screenshot: share or choose it, review the Bangla or English text read on your phone, then check it.",
+   "Results now highlight the words that raised each warning sign.",
+   "If you were scammed, bKash, Nagad and 999 are one tap away, with all other hotlines on a separate screen.",
+   "Family alerts on new pairings encrypt the message text for your guardian's phone, and you can see when the guardian opened them.",
+   "Delete your online data from Settings. Number reports now expire after about a year."
+  ],
+  "bn": [
+   "স্ক্রিনশট যাচাই করুন: ছবিটি শেয়ার করুন বা বেছে নিন, ফোনে পড়া বাংলা বা ইংরেজি লেখা মিলিয়ে নিয়ে যাচাই করুন।",
+   "ফলাফলে এখন দেখা যায়, কোন কথাগুলোর জন্য প্রতিটি বিপদের লক্ষণ ধরা পড়েছে।",
+   "প্রতারিত হলে এক ট্যাপেই বিকাশ, নগদ ও ৯৯৯-এ ফোন করুন। অন্য সব হটলাইন আলাদা পাতায়।",
+   "নতুন সংযোগে পরিবার সুরক্ষার মেসেজের লেখা অভিভাবকের ফোনের জন্য এনক্রিপ্ট হয়, আর অভিভাবক কখন দেখেছেন তা-ও জানা যায়।",
+   "সেটিংস থেকে আপনার অনলাইন তথ্য মুছতে পারবেন। নম্বর নিয়ে অভিযোগ এখন প্রায় এক বছর পর মুছে যায়।"
+  ]
+ },
+ {
   "version": "0.7.0",
   "date": "2026-11-23",
   "en": [
